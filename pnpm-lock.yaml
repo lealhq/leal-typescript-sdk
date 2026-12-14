@@ -25,7 +25,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.1
-        version: 4.1.12(@types/node@20.19.43)(msw@2.11.2(@types/node@20.19.43)(typescript@5.9.3))(vite@8.4.2(@types/node@20.19.43)(terser@5.51.4))
+        version: 4.1.12(@types/node@20.19.43)(msw@2.11.2(@types/node@20.19.43)(typescript@5.9.3))(vite@8.4.3(@types/node@20.19.43)(terser@5.51.4))
       webpack:
         specifier: ^5.105.4
         version: 5.113.0
@@ -873,8 +873,8 @@ packages:
     peerDependencies:
       browserslist: '>= 4.21.0'
 
-  vite@8.4.2:
-    resolution: {integrity: sha512-d4dCHvfwICKgIMhjM/z7jeDck0b8i/Wx+gXXKNPeJ/kWiwssd8b0euHVSV1AXPJfnT/WcTIaxsueWBemexUpzw==}
+  vite@8.4.3:
+    resolution: {integrity: sha512-mnTcDbQ162pSk9n/6RODI/jK0pz5CbqL23sIqwq6QUB3yseRLQZQX0lzrKP73vccwiE0aKCcI/WDQVX2dlp2Yg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -957,8 +957,8 @@ packages:
       jsdom:
         optional: true
 
-  watchpack@2.6.4:
-    resolution: {integrity: sha512-5H3Tce2GfzWbcr9VnSqyak2whFaONw4BdmI5BDnMXold4qSlCFd64XaMQESRh2vkDKmdUkv6rUo17UvZ9f9nXw==}
+  watchpack@2.8.0:
+    resolution: {integrity: sha512-4FxpPce9Z1mlqDKSKJDmsFrnlkQnWW41Ne3AnLGV1jQFNgzp4YJOw78Em68PiuWVPIzyc/4NwjU556BImZCT3w==}
     engines: {node: '>=10.13.0'}
 
   webpack-sources@3.8.0:
@@ -1198,14 +1198,14 @@ snapshots:
       chai: 6.3.0
       tinyrainbow: 3.2.1
 
-  '@vitest/mocker@4.1.12(msw@2.11.2(@types/node@20.19.43)(typescript@5.9.3))(vite@8.4.2(@types/node@20.19.43)(terser@5.51.4))':
+  '@vitest/mocker@4.1.12(msw@2.11.2(@types/node@20.19.43)(typescript@5.9.3))(vite@8.4.3(@types/node@20.19.43)(terser@5.51.4))':
     dependencies:
       '@vitest/spy': 4.1.12
       estree-walker: 3.0.3
       magic-string: 0.30.21
     optionalDependencies:
       msw: 2.11.2(@types/node@20.19.43)(typescript@5.9.3)
-      vite: 8.4.2(@types/node@20.19.43)(terser@5.51.4)
+      vite: 8.4.3(@types/node@20.19.43)(terser@5.51.4)
 
   '@vitest/pretty-format@4.1.12':
     dependencies:
@@ -1681,7 +1681,7 @@ snapshots:
       escalade: 3.2.0
       picocolors: 1.1.1
 
-  vite@8.4.2(@types/node@20.19.43)(terser@5.51.4):
+  vite@8.4.3(@types/node@20.19.43)(terser@5.51.4):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -1694,10 +1694,10 @@ snapshots:
       napi-windows-process-start-time: 0.1.0
       terser: 5.51.4
 
-  vitest@4.1.12(@types/node@20.19.43)(msw@2.11.2(@types/node@20.19.43)(typescript@5.9.3))(vite@8.4.2(@types/node@20.19.43)(terser@5.51.4)):
+  vitest@4.1.12(@types/node@20.19.43)(msw@2.11.2(@types/node@20.19.43)(typescript@5.9.3))(vite@8.4.3(@types/node@20.19.43)(terser@5.51.4)):
     dependencies:
       '@vitest/expect': 4.1.12
-      '@vitest/mocker': 4.1.12(msw@2.11.2(@types/node@20.19.43)(typescript@5.9.3))(vite@8.4.2(@types/node@20.19.43)(terser@5.51.4))
+      '@vitest/mocker': 4.1.12(msw@2.11.2(@types/node@20.19.43)(typescript@5.9.3))(vite@8.4.3(@types/node@20.19.43)(terser@5.51.4))
       '@vitest/pretty-format': 4.1.12
       '@vitest/runner': 4.1.12
       '@vitest/snapshot': 4.1.12
@@ -1714,14 +1714,14 @@ snapshots:
       tinyexec: 1.5.1
       tinyglobby: 0.2.17
       tinyrainbow: 3.2.1
-      vite: 8.4.2(@types/node@20.19.43)(terser@5.51.4)
+      vite: 8.4.3(@types/node@20.19.43)(terser@5.51.4)
       why-is-node-running: 2.3.0
     optionalDependencies:
       '@types/node': 20.19.43
     transitivePeerDependencies:
       - msw
 
-  watchpack@2.6.4:
+  watchpack@2.8.0:
     dependencies:
       graceful-fs: 4.2.12
 
@@ -1743,7 +1743,7 @@ snapshots:
       minimizer-webpack-plugin: 5.16.1(webpack@5.113.0)
       schema-utils: 4.8.7(webpack@5.113.0)
       tapable: 2.3.6
-      watchpack: 2.6.4
+      watchpack: 2.8.0
       webpack-sources: 3.8.0
     transitivePeerDependencies:
       - '@minify-html/node'
