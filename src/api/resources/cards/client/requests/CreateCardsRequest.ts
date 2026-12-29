@@ -35,6 +35,8 @@ export namespace CreateCardsRequest {
         initial_stamps?: number | undefined;
         /** Card name (e.g. 'Coffee Loyalty Card') */
         name: string;
+        /** Language of the wording Leal puts on wallet passes. Send null for the default, English. Changing it refreshes installed passes without notifying customers */
+        pass_language?: Card.PassLanguage | undefined;
         /** What the wallet pass QR holds. Defaults to 'link' for new cards */
         qr_style?: Card.QrStyle | undefined;
         /** Stamps the invited friend gets on their first stamped visit (>= 0 and < stamps_required, default 1) */
@@ -80,6 +82,17 @@ export namespace CreateCardsRequest {
             Wide: "wide",
         } as const;
         export type GoogleLogoStyle = (typeof GoogleLogoStyle)[keyof typeof GoogleLogoStyle];
+        /** Language of the wording Leal puts on wallet passes. Send null for the default, English. Changing it refreshes installed passes without notifying customers */
+        export const PassLanguage = {
+            En: "en",
+            De: "de",
+            Es: "es",
+            Fr: "fr",
+            It: "it",
+            Ja: "ja",
+            Pt: "pt",
+        } as const;
+        export type PassLanguage = (typeof PassLanguage)[keyof typeof PassLanguage];
         /** What the wallet pass QR holds. Defaults to 'link' for new cards */
         export const QrStyle = {
             Link: "link",

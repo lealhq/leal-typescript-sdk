@@ -28,6 +28,8 @@ export interface ListCardsResponseItem {
     initial_stamps: number;
     /** Card name (e.g. 'Coffee Loyalty Card') */
     name: string;
+    /** Language of the wording Leal puts on wallet passes ('Stamps', 'Next reward' and so on): 'en', 'de', 'es', 'fr', 'it', 'ja' or 'pt'. Null means English. Text you supply (header, fields, rewards) is never translated */
+    pass_language: string;
     /** What the wallet pass QR holds: 'link' (the customer's invite link with the card code after the #, readable by the Leal scanner and by `search`) or 'code' (the bare card code). Cards created before referrals use 'code' */
     qr_style: string;
     /** Stamps the invited friend gets when the referral pays out */

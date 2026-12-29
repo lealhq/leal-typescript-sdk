@@ -36,6 +36,8 @@ export namespace UpdateCardsRequest {
         initial_stamps?: number | undefined;
         /** Card name */
         name?: string | undefined;
+        /** Language of the wording Leal puts on wallet passes. Send null for the default, English. Changing it refreshes installed passes without notifying customers */
+        pass_language?: Card.PassLanguage | undefined;
         /** What the wallet pass QR holds. Changing it refreshes installed passes; passes still showing the old QR keep scanning */
         qr_style?: Card.QrStyle | undefined;
         /** Stamps the invited friend gets (>= 0 and < stamps_required) */
@@ -81,6 +83,17 @@ export namespace UpdateCardsRequest {
             Wide: "wide",
         } as const;
         export type GoogleLogoStyle = (typeof GoogleLogoStyle)[keyof typeof GoogleLogoStyle];
+        /** Language of the wording Leal puts on wallet passes. Send null for the default, English. Changing it refreshes installed passes without notifying customers */
+        export const PassLanguage = {
+            En: "en",
+            De: "de",
+            Es: "es",
+            Fr: "fr",
+            It: "it",
+            Ja: "ja",
+            Pt: "pt",
+        } as const;
+        export type PassLanguage = (typeof PassLanguage)[keyof typeof PassLanguage];
         /** What the wallet pass QR holds. Changing it refreshes installed passes; passes still showing the old QR keep scanning */
         export const QrStyle = {
             Link: "link",
