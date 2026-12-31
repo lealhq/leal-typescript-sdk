@@ -19,6 +19,8 @@ export interface CreateCustomersResponse {
     id: number;
     /** Last name */
     last_name: string;
+    /** True when this customer joined after the store's Free plan was full. Only the first name is returned until the store upgrades; stamping and redeeming work as normal */
+    locked: boolean;
     /** Free form per customer data */
     metadata: Record<string, unknown>;
     /** Phone number, unique per store */
